@@ -1541,6 +1541,12 @@ const trexEventPayloads = {
     "WorkStationId": 0
   }
 }`,
+  "OnDefectLabelPrinting": `{
+  "WorkStationId": 0,
+  "DefectEntryId": 0,
+  "IsHandled": false
+  },  
+}`,
     "OnDefectEntryOperatorConfirmationFailed": `{
   "ConfirmationMessage": "",
   "DefectId": 0,
@@ -6706,6 +6712,7 @@ function showPayloadTree(jsonStr, containerId) {
         {event: "OnDefectAmountQuerying", description: "Iskarta miktarı sorgulanırken tetiklenir."},
         {event: "OnDefectEntryCreated", description: "Iskarta girişi oluşturulduğunda tetiklenir."},
         {event: "OnDefectEntryDeleted", description: "Iskarta girişi silindiğinde tetiklenir."},
+        {event: "OnDefectLabelPrinting", description: "Iskarta etiketi basılırken tetiklenir."},
         {event: "OnDefectQuantityConverting", description: "Iskarta miktarı çevrimi sırasında tetiklenir."},
         {event: "OnSerieDefectCreated", description: "Seri bazlı ıskarta oluşturulduğunda tetiklenir."},
 

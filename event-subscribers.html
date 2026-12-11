@@ -3404,6 +3404,10 @@ const trexEventPayloads = {
   "MaintenanceServiceRequestId": 0,
   "WorkStationId": 0
 }`,
+    "OnMaintenanceEmployeeAdded": `{
+  "EmployeeId": 0,
+  "WorkStationId": 0
+}`,
     "OnMaterialCounterIncreased": `{
   "ActualConsumption": 0.0,
   "GroupCode": "",
@@ -6813,6 +6817,7 @@ function showPayloadTree(jsonStr, containerId) {
         {event: "OnMaintenancePlanSetting", description: "Bakım planı ayarlanırken tetiklenir."},
         {event: "OnMaintenanceServiceReceiptCreated", description: "Bakım servis fişi oluşturulduğunda tetiklenir."},
         {event: "OnMaintenanceServiceRequestCreated", description: "Bakım servis talebi oluşturulduğunda tetiklenir."},
+        {event: "OnMaintenanceEmployeeAdded", description: "Bakım çalışanı eklendiğinde tetiklenir."},
         {event: "OnOperatorCreatingMaintenanceOrder", description: "Operatör bakım emri oluştururken tetiklenir."},
         {event: "OnOperatorMaintenaceInterventionEnded", description: "Operatör bakım müdahalesi bittiğinde tetiklenir."},
         {event: "OnPeriodicalMaintenanceApproved", description: "Periyodik bakım onaylandığında tetiklenir."},
